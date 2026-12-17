@@ -1,0 +1,6 @@
+{
+  "name": "State of Talon Police Recruitment — William Hunter",
+  "description": "Official State of Talon Police Department recruitment portal and interactive curriculum vitae for applicant William Hunter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
